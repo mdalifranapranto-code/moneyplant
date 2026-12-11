@@ -1,0 +1,6 @@
+{
+  "name": "TakaTrack 100",
+  "description": "Daily ৳100 expense and savings tracker with Lavender & Rose glass design and live Google Sheets sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
